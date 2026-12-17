@@ -296,3 +296,5 @@
 {"kind":"nightly-refresh","ranAt":"2026-12-15T04:30:16.848Z","startedAt":"2026-12-15T03:28:04.071Z","priorityCount":0,"fromQueue":0,"fromContamination":0,"zeroLimit":null,"skipZero":false}
 {"kind":"nightly-zero-trials","ranAt":"2026-12-16T04:23:03.798Z","diseasesChecked":5489,"transitionsToNonZero":[],"durationMs":3717999,"errors":[]}
 {"kind":"nightly-refresh","ranAt":"2026-12-16T04:23:09.486Z","startedAt":"2026-12-16T03:21:04.351Z","priorityCount":0,"fromQueue":0,"fromContamination":0,"zeroLimit":null,"skipZero":false}
+{"kind":"nightly-zero-trials","ranAt":"2026-12-17T04:25:14.580Z","diseasesChecked":5489,"transitionsToNonZero":["99918"],"durationMs":3882113,"errors":[]}
+{"kind":"nightly-refresh","ranAt":"2026-12-17T04:25:21.097Z","startedAt":"2026-12-17T03:20:30.968Z","priorityCount":0,"fromQueue":0,"fromContamination":0,"zeroLimit":null,"skipZero":false}
